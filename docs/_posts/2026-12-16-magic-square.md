@@ -5,7 +5,6 @@ excerpt: "I played the quantum magic square game on ibm_phoenix, IBM's 120-qubit
 image: "/assets/magic-square/fig3-search.png"
 social_image: "/assets/magic-square/fig3-search-social.png"
 image_alt: "Every game played on ibm_phoenix as a dot, by game number and win rate, next to the chip with the layouts of the two circled scores"
-unlisted: true
 ---
 
 On December 13 and 14, 2026, I played the quantum magic square game on `ibm_phoenix`, IBM's 120-qubit cloud quantum computer.
