@@ -79,12 +79,14 @@ Two AI agents, Neon and then Fable, did the hill climbing by running a closed lo
 Typically they'd try several variations side by side in one job and keep the ones that did best.
 As shown in Figure 3, most of the improvement came in the first 100 games.
 
-![Every game played on ibm_phoenix as a dot, by game number and win rate, next to the chip with the layouts of the two circled scores](/assets/magic-square/fig3-search.png)
+![Every game played on ibm_phoenix as a dot, by game number and win rate, next to the chip with the layouts of the two circled scores](/assets/magic-square/fig3-search.webp)
 
 *Figure 3. Every game played on `ibm_phoenix`.
 Each dot is the win rate of one version of the game in one job.
 Most of the improvement came in the first 100 games.
-The circled dots are the two scores at the top of this post, each from a layout named before its job ran.*
+The circled dots are the two scores at the top of this post.
+Each layout was picked from earlier, shorter games and then played again for 450,000 rounds.
+Most of the higher dots are short games, where chance moves the score more.*
 
 One of the first things they tried was playing the game on different sets of 4 qubits on Phoenix.
 A 12-qubit version of the game with 8 helpers scored 0.26 points higher than the original 10-qubit version when they were run side by side.
