@@ -1,7 +1,6 @@
 ---
 title: "In-place escape into a qLDPC code"
 date: 2026-12-19
-unlisted: true
 excerpt: "I sent a magic state, a Bell pair and a |+⟩ through an in-place escape into a 28-qubit qLDPC code on ibm_phoenix."
 image: "/assets/in-place-escape/fig1-diagram.png"
 social_image: "/assets/in-place-escape/fig1-diagram-social.png"
